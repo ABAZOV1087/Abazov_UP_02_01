@@ -1,0 +1,51 @@
+﻿<Window x:Class="AbazovBicycleDriveApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ООО «ВелосипедДрайв»"
+        Icon="Resources/icon.ico"
+        Height="720" Width="1150"
+        MinHeight="600" MinWidth="950"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="65"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="{StaticResource SecondaryBackgroundBrush}" Padding="15,8">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Grid.Column="0" Orientation="Horizontal" VerticalAlignment="Center">
+                    <Image Source="Resources/icon.png" Height="42" Width="42" Stretch="Uniform" Margin="0,0,12,0"/>
+                    <TextBlock x:Name="PageHeaderTextBlock"
+                               Text="Авторизация"
+                               Foreground="White"
+                               FontSize="20"
+                               FontWeight="Bold"/>
+                </StackPanel>
+
+                <StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Center">
+                    <TextBlock x:Name="UserFullNameTextBlock"
+                               Foreground="White"
+                               FontWeight="SemiBold"
+                               Margin="0,0,15,0"/>
+                    <Button x:Name="BackButton"
+                            Content="Назад"
+                            Style="{StaticResource AccentButtonStyle}"
+                            Visibility="Collapsed"
+                            Click="BackButton_Click"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <Frame x:Name="MainFrame"
+               Grid.Row="1"
+               NavigationUIVisibility="Hidden"
+               Navigated="MainFrame_Navigated"/>
+    </Grid>
+</Window>

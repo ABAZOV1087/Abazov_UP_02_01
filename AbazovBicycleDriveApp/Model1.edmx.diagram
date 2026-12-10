@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="87d35e6ee10d443895742cefd9b27165" Name="Diagram1">
+        <EntityTypeShape EntityType="AbazovBicycleDriveDBModel.Category" Width="1.5" PointX="0.75" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="AbazovBicycleDriveDBModel.Manufacturer" Width="1.5" PointX="0.75" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="AbazovBicycleDriveDBModel.Order" Width="1.5" PointX="3" PointY="11.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="AbazovBicycleDriveDBModel.OrderProduct" Width="1.5" PointX="5.25" PointY="3.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="AbazovBicycleDriveDBModel.OrderStatus" Width="1.5" PointX="0.75" PointY="9.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="AbazovBicycleDriveDBModel.PickupPoint" Width="1.5" PointX="0.75" PointY="11.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="AbazovBicycleDriveDBModel.Product" Width="1.5" PointX="3" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="AbazovBicycleDriveDBModel.Role" Width="1.5" PointX="1.5" PointY="17.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="AbazovBicycleDriveDBModel.Supplier" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="AbazovBicycleDriveDBModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="7" IsExpanded="true" />
+        <EntityTypeShape EntityType="AbazovBicycleDriveDBModel.User" Width="1.5" PointX="0.75" PointY="14" IsExpanded="true" />
+        <AssociationConnector Association="AbazovBicycleDriveDBModel.FK__Product__Categor__5DCAEF64" ManuallyRouted="false" />
+        <AssociationConnector Association="AbazovBicycleDriveDBModel.FK__Product__Manufac__5CD6CB2B" ManuallyRouted="false" />
+        <AssociationConnector Association="AbazovBicycleDriveDBModel.FK__Order__ClientId__6A30C649" ManuallyRouted="false" />
+        <AssociationConnector Association="AbazovBicycleDriveDBModel.FK__Order__PickupPoi__693CA210" ManuallyRouted="false" />
+        <AssociationConnector Association="AbazovBicycleDriveDBModel.FK__Order__StatusId__6B24EA82" ManuallyRouted="false" />
+        <AssociationConnector Association="AbazovBicycleDriveDBModel.FK__OrderProd__Order__6E01572D" ManuallyRouted="false" />
+        <AssociationConnector Association="AbazovBicycleDriveDBModel.FK__OrderProd__Produ__6EF57B66" ManuallyRouted="false" />
+        <AssociationConnector Association="AbazovBicycleDriveDBModel.FK__Product__Supplie__5BE2A6F2" ManuallyRouted="false" />
+        <AssociationConnector Association="AbazovBicycleDriveDBModel.FK__User__RoleId__4E88ABD4" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
