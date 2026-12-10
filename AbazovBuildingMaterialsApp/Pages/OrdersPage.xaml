@@ -1,0 +1,66 @@
+﻿<Page x:Class="AbazovBuildingMaterialsApp.OrdersPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Список заказов">
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <ListView x:Name="OrdersListView" Grid.Row="0" HorizontalContentAlignment="Stretch" MouseDoubleClick="OrdersListView_MouseDoubleClick">
+            <ListView.ItemContainerStyle>
+                <Style TargetType="ListViewItem">
+                    <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+                    <Setter Property="Margin" Value="0,3"/>
+                </Style>
+            </ListView.ItemContainerStyle>
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Border Background="White" BorderBrush="#999" BorderThickness="1" Padding="12">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="160"/>
+                            </Grid.ColumnDefinitions>
+
+                            <StackPanel Grid.Column="0">
+                                <TextBlock FontWeight="Bold" FontSize="15">
+                                    <Run Text="Артикул заказа: "/>
+                                    <Run Text="{Binding OrderArticles, Mode=OneWay}"/>
+                                </TextBlock>
+                                <TextBlock Margin="0,4,0,0">
+                                    <Run Text="Статус заказа: " FontWeight="Bold"/>
+                                    <Run Text="{Binding OrderStatus.StatusName, Mode=OneWay}"/>
+                                </TextBlock>
+                                <TextBlock Margin="0,2,0,0">
+                                    <Run Text="Адрес пункта выдачи: " FontWeight="Bold"/>
+                                    <Run Text="{Binding PickupPoint.Address, Mode=OneWay}"/>
+                                </TextBlock>
+                                <TextBlock Margin="0,2,0,0">
+                                    <Run Text="Дата заказа: " FontWeight="Bold"/>
+                                    <Run Text="{Binding OrderDate, Mode=OneWay, StringFormat={}{0:dd.MM.yyyy}}"/>
+                                </TextBlock>
+                            </StackPanel>
+
+                            <Border Grid.Column="1" BorderBrush="#999" BorderThickness="1,0,0,0" Padding="8">
+                                <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                                    <TextBlock Text="Дата доставки" FontWeight="Bold" HorizontalAlignment="Center"/>
+                                    <TextBlock Text="{Binding DeliveryDate, Mode=OneWay, StringFormat={}{0:dd.MM.yyyy}}" FontSize="15" HorizontalAlignment="Center" Margin="0,5,0,0"/>
+                                </StackPanel>
+                            </Border>
+                        </Grid>
+                    </Border>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+        <DockPanel Grid.Row="1" LastChildFill="False" Margin="0,10,0,0">
+            <Button Content="Назад" Background="#6C757D" DockPanel.Dock="Left" Click="BackBtn_Click"/>
+            <StackPanel Orientation="Horizontal" DockPanel.Dock="Right">
+                <Button x:Name="AddOrderBtn" Content="Добавить заказ" Visibility="Collapsed" Click="AddOrderBtn_Click"/>
+                <Button x:Name="DeleteOrderBtn" Content="Удалить заказ" Background="#DC3545" Visibility="Collapsed" Click="DeleteOrderBtn_Click"/>
+            </StackPanel>
+        </DockPanel>
+    </Grid>
+</Page>

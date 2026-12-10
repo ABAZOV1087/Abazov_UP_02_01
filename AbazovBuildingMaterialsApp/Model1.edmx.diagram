@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="2af9a934d20043a1b3c0e7969fe84def" Name="Diagram1">
+        <EntityTypeShape EntityType="BuildingMaterialsDBModel.Category" Width="1.5" PointX="0.75" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="BuildingMaterialsDBModel.Manufacturer" Width="1.5" PointX="0.75" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="BuildingMaterialsDBModel.Order" Width="1.5" PointX="3" PointY="15.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="BuildingMaterialsDBModel.OrderProduct" Width="1.5" PointX="5.25" PointY="2.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="BuildingMaterialsDBModel.OrderStatus" Width="1.5" PointX="0.75" PointY="13.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="BuildingMaterialsDBModel.PickupPoint" Width="1.5" PointX="0.75" PointY="15.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="BuildingMaterialsDBModel.Product" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="BuildingMaterialsDBModel.Role" Width="1.5" PointX="1.5" PointY="21.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="BuildingMaterialsDBModel.Supplier" Width="1.5" PointX="0.75" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="BuildingMaterialsDBModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BuildingMaterialsDBModel.Unit" Width="1.5" PointX="0.75" PointY="10.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="BuildingMaterialsDBModel.User" Width="1.5" PointX="0.75" PointY="17.75" IsExpanded="true" />
+        <AssociationConnector Association="BuildingMaterialsDBModel.FK_Product_Category" ManuallyRouted="false" />
+        <AssociationConnector Association="BuildingMaterialsDBModel.FK_Product_Manufacturer" ManuallyRouted="false" />
+        <AssociationConnector Association="BuildingMaterialsDBModel.FK_Order_PickupPoint" ManuallyRouted="false" />
+        <AssociationConnector Association="BuildingMaterialsDBModel.FK_Order_Status" ManuallyRouted="false" />
+        <AssociationConnector Association="BuildingMaterialsDBModel.FK_Order_User" ManuallyRouted="false" />
+        <AssociationConnector Association="BuildingMaterialsDBModel.FK_OrderProduct_Order" ManuallyRouted="false" />
+        <AssociationConnector Association="BuildingMaterialsDBModel.FK_OrderProduct_Product" ManuallyRouted="false" />
+        <AssociationConnector Association="BuildingMaterialsDBModel.FK_Product_Supplier" ManuallyRouted="false" />
+        <AssociationConnector Association="BuildingMaterialsDBModel.FK_Product_Unit" ManuallyRouted="false" />
+        <AssociationConnector Association="BuildingMaterialsDBModel.FK_User_Role" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
